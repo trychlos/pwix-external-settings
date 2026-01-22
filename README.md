@@ -2,7 +2,9 @@
 
 ## What is it ?
 
-The `pwix:external-settings` package extends `pwix:env-settings` by letting the integrator to address external settings JSON files.
+The `pwix:external-settings` package extends `pwix:env-settings` by allowing the integrator to address external settings JSON files.
+
+These external settings will have a higher precedence than those from assets as provided by `pwix:env-settings`.
 
 ## Usage
 

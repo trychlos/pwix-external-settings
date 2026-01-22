@@ -6,7 +6,7 @@
 
     Release date: 
 
-    - 
+    - Fix exported variable to be ExternalSettings
 
 ### 1.0.0
 

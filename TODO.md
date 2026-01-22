@@ -20,4 +20,4 @@
 
 ---
 P. Wieser
-- Last updated on 2026, Jan. 22th
+- Last updated on 2026, Jan. 22nd

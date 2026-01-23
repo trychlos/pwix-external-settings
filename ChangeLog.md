@@ -2,9 +2,9 @@
 
 ## ChangeLog
 
-### 1.1.4-rc.0
+### 1.1.4
 
-    Release date: 
+    Release date: 2026- 1-23
 
     - Fix MD files format
 
@@ -47,3 +47,4 @@
 ---
 P. Wieser
 - Last updated on 2026, Jan. 23rd
+

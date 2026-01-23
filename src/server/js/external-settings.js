@@ -18,7 +18,7 @@ let timer;
 let watchers = [];
 
 async function recompute(){
-    console.debug( 'recompute()' );
+    _verbose( ExternalSettings.C.Verbose.RECOMPUTE, 'recompute()' );
     let promises = [];
     for( const path of watchers ){
         promises.push(
@@ -48,12 +48,14 @@ async function recompute(){
 
 // the watcher function triggered on each file change
 async function watcher( eventType, filename ){
+    _verbose( ExternalSettings.C.Verbose.WATCH, 'watcher()', 'eventType',eventType, 'filename', filename );
     //console.debug( 'watcher()', eventType, filename );
     clearTimeout( timer );
     timer = setTimeout(() => { recompute(); }, debounceTimer );
 }
 
 function parseExternalSettings(){
+    _verbose( ExternalSettings.C.Verbose.FUNCTIONS, 'parseExternalSettings()' );
     const name = ExternalSettings.configure().environmentVariableName;
     const separator = ExternalSettings.configure().pathSeparator;
     if( name && process.env[name] ){

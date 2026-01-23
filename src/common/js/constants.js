@@ -7,6 +7,8 @@ ExternalSettings.C = {
     Verbose: {
         NONE: 0,
         CONFIGURE:      0x01 <<  0,
-        FUNCTIONS:      0x01 <<  1
+        FUNCTIONS:      0x01 <<  1,
+        WATCH:          0x01 <<  2,
+        RECOMPUTE:      0x01 <<  3
     }
 };

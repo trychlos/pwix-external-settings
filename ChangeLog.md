@@ -2,11 +2,11 @@
 
 ## ChangeLog
 
-### 1.0.2-rc.0
+### 1.1.0-rc.0
 
     Release date: 
 
-    - 
+    - Define WATCH and RECOMPUTE new verbosity levels, thus bumping minor candidate version number
 
 ### 1.0.1
 

@@ -64,6 +64,14 @@ Known configuration options are:
 
         Trace functions calls
 
+    - `ExternalSettings.C.Verbose.WATCH`
+
+        Trace the watch events
+
+    - `ExternalSettings.C.Verbose.RECOMPUTE`
+
+        Trace the recompute operations
+
     Defaults to `ExternalSettings.C.Verbose.CONFIGURE`.
 
 Please note that `ExternalSettings.configure()` method should be called in the same terms both in client and server sides.

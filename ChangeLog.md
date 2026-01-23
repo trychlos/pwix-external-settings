@@ -2,6 +2,12 @@
 
 ## ChangeLog
 
+### 1.1.6-rc.0
+
+    Release date: 
+
+    - 
+
 ### 1.1.5
 
     Release date: 2026- 1-23

@@ -2,9 +2,9 @@
 
 ## ChangeLog
 
-### 1.1.3-rc.0
+### 1.1.3
 
-    Release date: 
+    Release date: 2026- 1-23
 
     - Fix MD files format
 
@@ -41,3 +41,4 @@
 ---
 P. Wieser
 - Last updated on 2026, Jan. 23rd
+\n

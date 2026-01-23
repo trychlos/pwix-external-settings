@@ -6,7 +6,7 @@
 
     Release date: 
 
-    - 
+    - Fix MD files format
 
 ### 1.1.3
 
@@ -47,4 +47,3 @@
 ---
 P. Wieser
 - Last updated on 2026, Jan. 23rd
-\n

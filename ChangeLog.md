@@ -2,9 +2,9 @@
 
 ## ChangeLog
 
-### 1.1.0-rc.0
+### 1.1.0
 
-    Release date: 
+    Release date: 2026- 1-23
 
     - Define WATCH and RECOMPUTE new verbosity levels, thus bumping minor candidate version number
 
@@ -22,4 +22,4 @@
 
 ---
 P. Wieser
-- Last updated on 2026, Jan. 22nd
+- Last updated on 2026, Jan. 23rd

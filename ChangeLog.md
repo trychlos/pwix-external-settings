@@ -6,7 +6,7 @@
 
     Release date: 
 
-    - 
+    - Fix MD files format
 
 ### 1.1.0
 

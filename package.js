@@ -1,6 +1,6 @@
 Package.describe({
     name: 'pwix:external-settings',
-    version: '1.1.6-rc.0',
+    version: '1.1.6',
     summary: 'A featured extension of pwix:env-settings',
     git: 'https://github.com/trychlos/pwix-external-settings.git',
     documentation: 'README.md'

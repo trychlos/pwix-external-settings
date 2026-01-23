@@ -2,9 +2,9 @@
 
 ## ChangeLog
 
-### 1.1.6-rc.0
+### 1.1.6
 
-    Release date: 
+    Release date: 2026- 1-23
 
     - Fix MD files format
 

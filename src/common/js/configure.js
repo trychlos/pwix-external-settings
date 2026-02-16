@@ -23,10 +23,21 @@ ExternalSettings._defaults = {
  */
 ExternalSettings.configure = function( o ){
     if( o && _.isObject( o )){
-        _conf = _.merge( ExternalSettings._defaults, _conf, o );
-        ExternalSettings._conf.set( _conf );
-        // be verbose if asked for
-        _verbose( ExternalSettings.C.Verbose.CONFIGURE, 'configure() with', o );
+        // check that keys exist
+        let built_conf = {};
+        Object.keys( o ).forEach(( it ) => {
+            if( Object.keys( ExternalSettings._defaults ).includes( it )){
+                built_conf[it] = o[it];
+            } else {
+                console.warn( 'pwix:external-settings configure() ignore unmanaged key \''+it+'\'' );
+            }
+        });
+        if( Object.keys( built_conf ).length ){
+            _conf = _.merge( ExternalSettings._defaults, _conf, built_conf );
+            ExternalSettings._conf.set( _conf );
+            // be verbose if asked for
+            _verbose( ExternalSettings.C.Verbose.CONFIGURE, 'configure() with', built_conf );
+        }
     }
     // also acts as a getter
     return ExternalSettings._conf.get();

@@ -12,6 +12,7 @@ Install the package with the usual command:
 
 ```sh
     meteor add pwix:external-settings
+    meteor npm install lodash --save
 ```
 
 ## Provides

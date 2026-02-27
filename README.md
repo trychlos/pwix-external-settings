@@ -6,6 +6,8 @@ The `pwix:external-settings` package extends `pwix:env-settings` by allowing the
 
 These external settings will have a higher precedence than those from assets as provided by `pwix:env-settings`.
 
+This let the application have runtime settings which can be updated without having to rebuilt, re-release of even restart the application.
+
 ## Usage
 
 Install the package with the usual command:

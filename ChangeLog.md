@@ -2,11 +2,12 @@
 
 ## ChangeLog
 
-### 1.1.7-rc.0
+### 1.2.0-rc.0
 
     Release date: 
 
     - configure() now warns for unmanaged keys
+    - Use pwix:logger universal logger, thus bumping minor candidate version number
 
 ### 1.1.6
 

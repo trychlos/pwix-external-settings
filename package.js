@@ -1,6 +1,6 @@
 Package.describe({
     name: 'pwix:external-settings',
-    version: '1.1.7-rc.0',
+    version: '1.2.0-rc.0',
     summary: 'A featured extension of pwix:env-settings',
     git: 'https://github.com/trychlos/pwix-external-settings.git',
     documentation: 'README.md'
@@ -30,6 +30,7 @@ function configure( api ){
     api.versionsFrom([ '2.9.0', '3.0-rc.0' ]);
     _use( 'ecmascript' );
     _use( 'pwix:env-settings@2.0.0' );
+    _use( 'pwix:logger@1.0.0-rc' );
     _use( 'reactive-var' );
     _use( 'tmeasday:check-npm-versions@1.0.2 || 2.0.0-beta.0', 'server' );
     _use( 'tracker' );

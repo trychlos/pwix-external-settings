@@ -2,9 +2,9 @@
 
 ## ChangeLog
 
-### 1.2.0-rc.0
+### 1.2.0
 
-    Release date: 
+    Release date: 2026- 4- 3
 
     - configure() now warns for unmanaged keys
     - Use pwix:logger universal logger, thus bumping minor candidate version number
@@ -65,4 +65,4 @@
 
 ---
 P. Wieser
-- Last updated on 2026, Jan. 23rd
+- Last updated on 2026, Apr. 3rd
